@@ -20,7 +20,9 @@ This document covers both frontend and backend components as they are essential 
 
 ---
 
-## Requirments in progress
+## Requirments WIP
+
+Andi: 4 + 13
 
 ## Requirments done
 * `1`
@@ -48,7 +50,7 @@ This document covers both frontend and backend components as they are essential 
 | 10 | As a customer, I want to view my past bookings so that I can keep track of what tools I’ve used and returned. | Given that I am logged in, when I open booking history, then I should see a list of past rentals (inactive bookings) with dates. | Should | Andreas |
 | 11 | As a customer, I want to contact customer service regarding bookings so that I can get support if needed. | Given that I have a problem, when I open the support section, then I should be able to send a message regarding a booking. | Should | Sergiu |
 | 12 | As a customer, I want to receive reminder emails or push notifications before pickup so that I don’t forget my booking. | Given a booking, when the pickup date approaches, then the system should send a reminder email or push notification. | Should | Andreas |
-| 13 | As a customer, I want to delete my account if I no longer use the service. | Given that I am logged in, when I choose to delete my account, then the system should remove my data after confirmation. | Could | Sergiu |
+| 13 | As a customer, I want to delete my account if I no longer use the service. | Given that I am logged in, when I choose to delete my account, then the system should remove my data after confirmation. | Could | Andi |
 | 14 | As a customer, I want to rate tools so that others can benefit from my experience. | Given a past booking, when I submit a rating, then it should be saved and displayed with the tool. | Could | Andreas |
 | 15 | As a customer, I want to edit my personal information so that my profile is up to date. | Given that I’m logged in, when I update my data, then the changes should be saved in the system. | Could | Sergiu |
 
