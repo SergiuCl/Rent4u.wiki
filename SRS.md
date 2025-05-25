@@ -27,6 +27,7 @@ This document covers both frontend and backend components as they are essential 
 * `3`
 * `5`
 * `6`
+* `7`
 * `8`
 
 ## Functional Requirements
