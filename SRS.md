@@ -21,9 +21,10 @@ This document covers both frontend and backend components as they are essential 
 ---
 
 ## Requirments in progress
-* `2`
+
 ## Requirments done
 * `1`
+* `2`
 * `3`
 * `5`
 * `6`
