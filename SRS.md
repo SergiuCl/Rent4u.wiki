@@ -30,6 +30,7 @@ This document covers both frontend and backend components as they are essential 
 * `6`
 * `7`
 * `8`
+* `9` - `BUT - currently only images via URL supported`
 
 ## Functional Requirements
 
