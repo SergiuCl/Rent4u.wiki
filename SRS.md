@@ -26,7 +26,7 @@ Andi: 4 + 13
 
 Sergiu: 
 
-## Requirments done
+## Functional Requirments done
 * `1`
 * `2`
 * `3`
@@ -36,6 +36,11 @@ Sergiu:
 * `8`
 * `9` - `BUT - currently only images via URL supported` - according to Leon, this is enough
 * `11`
+
+## Non-Functional Requirments done
+* `A`
+* `B`
+* `C`
 
 ## Functional Requirements
 
