@@ -15,3 +15,5 @@
   - when no bookings
   - go to tools button displayed
   - cancelling bookings is not allowed <48h in advance
+- contact us
+  - send a message `!! Important - make sure you are logged in in gmail before to not loose time on the presentation`
