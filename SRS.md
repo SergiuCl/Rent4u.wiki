@@ -24,7 +24,7 @@ This document covers both frontend and backend components as they are essential 
 
 Andi: 4 + 13
 
-Sergiu: 
+Sergiu: 10
 
 ## Functional Requirments done
 * `1`
