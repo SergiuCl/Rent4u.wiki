@@ -24,7 +24,7 @@ This document covers both frontend and backend components as they are essential 
 
 Andi: 4 + 13
 
-Sergiu: 11
+Sergiu: 
 
 ## Requirments done
 * `1`
@@ -34,7 +34,8 @@ Sergiu: 11
 * `6`
 * `7`
 * `8`
-* `9` - `BUT - currently only images via URL supported`
+* `9` - `BUT - currently only images via URL supported` - according to Leon, this is enough
+* `11`
 
 ## Functional Requirements
 
