@@ -1,0 +1,17 @@
+To show:
+- authentication
+  - registration
+  - login
+  - logout
+  - form validation
+- tool list
+  - filtering
+  - loading only 10 items at a time
+- adding new tool as admin
+- detail screen
+- booking screen
+  - choosing dates where someone already selected some days
+- my bookings
+  - when no bookings
+  - go to tools button displayed
+  - cancelling bookings is not allowed <48h in advance
