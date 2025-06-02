@@ -22,7 +22,7 @@ This document covers both frontend and backend components as they are essential 
 
 ## Requirments WIP
 
-Andi: 4 + 13
+Andi: 13, 15, D 
 
 Sergiu: 10
 
@@ -30,6 +30,7 @@ Sergiu: 10
 * `1`
 * `2`
 * `3`
+* `4`
 * `5`
 * `6`
 * `7`
