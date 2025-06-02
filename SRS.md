@@ -59,9 +59,9 @@ ID | User Story | Acceptance Criteria | Prio | Responsible | Status
 10 | As a customer, I want to view my past bookings so that I can keep track of what tools I’ve used and returned. | Given that I am logged in, when I open booking history, then I should see a list of past rentals (inactive bookings) with dates. | Should | Andreas |  
 11 | As a customer, I want to contact customer service regarding bookings so that I can get support if needed. | Given that I have a problem, when I open the support section, then I should be able to send a message regarding a booking. | Should | Sergiu | Done
 12 | As a customer, I want to receive reminder emails or push notifications before pickup so that I don’t forget my booking. | Given a booking, when the pickup date approaches, then the system should send a reminder email or push notification. | Should | Andreas |  
-13 | As a customer, I want to delete my account if I no longer use the service. | Given that I am logged in, when I choose to delete my account, then the system should remove my data after confirmation. | Could | Andi |  
-14 | As a customer, I want to rate tools so that others can benefit from my experience. | Given a past booking, when I submit a rating, then it should be saved and displayed with the tool. | Could | Andreas |  
-15 | As a customer, I want to edit my personal information so that my profile is up to date. | Given that I’m logged in, when I update my data, then the changes should be saved in the system. | Could | Sergiu |  
+13 | As a customer, I want to delete my account if I no longer use the service. | Given that I am logged in, when I choose to delete my account, then the system should remove my data after confirmation. | Could | Andi | WiP | 
+14 | As a customer, I want to rate tools so that others can benefit from my experience. | Given a past booking, when I submit a rating, then it should be saved and displayed with the tool. | Could | Andreas |  WiP |
+15 | As a customer, I want to edit my personal information so that my profile is up to date. | Given that I’m logged in, when I update my data, then the changes should be saved in the system. | Could | Sergiu |  WiP |
 
 † Image‐upload currently supports URL‐only (per Leon’s confirmation), which meets acceptance criteria for requirement 9.
 
@@ -69,11 +69,11 @@ ID | User Story | Acceptance Criteria | Prio | Responsible | Status
 
 ## Quality of Service
 
-| ID | Requirement | Prioritization |
-|----|-------------|----------------|
-| A | Only admin users shall have access to tool management functions. | Must |
-| B | The app should support English language and localization. | Must |
-| C | App data must be persisted in a remote database. | Must |
-| D | The app should support another language and localization (e.g., German or Romanian). | Should |
-| E | Features shall be modularized and well-documented. | Should |
-| F | User feedback (e.g. success or error messages) should be clearly displayed for each action. | Should |
+| ID | Requirement | Prioritization | Status |
+|----|-------------|----------------|--------|
+| A | Only admin users shall have access to tool management functions. | Must | Done |
+| B | The app should support English language and localization. | Must | Done |
+| C | App data must be persisted in a remote database. | Must | Done |
+| D | The app should support another language and localization (e.g., German or Romanian). | Should | WiP |
+| E | Features shall be modularized and well-documented. | Should | WiP |
+| F | User feedback (e.g. success or error messages) should be clearly displayed for each action. | Should | WiP |
