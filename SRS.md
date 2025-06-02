@@ -63,6 +63,8 @@ ID | User Story | Acceptance Criteria | Prio | Responsible | Status
 14 | As a customer, I want to rate tools so that others can benefit from my experience. | Given a past booking, when I submit a rating, then it should be saved and displayed with the tool. | Could | Andreas |  
 15 | As a customer, I want to edit my personal information so that my profile is up to date. | Given that I’m logged in, when I update my data, then the changes should be saved in the system. | Could | Sergiu |  
 
+† Image‐upload currently supports URL‐only (per Leon’s confirmation), which meets acceptance criteria for requirement 9.
+
 ---
 
 ## Quality of Service
